@@ -2,7 +2,7 @@ fastapi==0.168.5
 uvicorn[standard]==0.58.0
 httpx==0.29.0
 aiosqlite==0.22.1
-edge-tts==7.4.2
+edge-tts==7.4.3
 beautifulsoup4==4.15.0
 mutagen==1.48.1
 croniter==8.0.1
